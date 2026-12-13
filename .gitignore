@@ -1,0 +1,5 @@
+*.bak
+*.log
+audit_report*.txt
+.DS_Store
+.env
