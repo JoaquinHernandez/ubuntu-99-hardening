@@ -2,6 +2,7 @@
 hit 99% Security Hardening  
 # Ubuntu 99% Server Hardening Stack
 
+https://share.gemini.google/lISCjFi1xs9B
 Automated, production-safe security baseline for Ubuntu 24.04 / 26.04 LTS servers.
 
 ## What It Configures
